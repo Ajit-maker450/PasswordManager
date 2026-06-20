@@ -37,7 +37,7 @@ PassOP consists of two main components:
 
 ## User Workflow
 
-1. **Access the Application**: Open PassOP in your browser (typically at  https://password-manager-delta-seven.vercel.app after setup).
+1. **Access the Application**: Open PassOP in your browser (typically at  https://passwordmanage.vercel.app after setup).
 2. **Add a Password**:
    - Enter the website URL, username, and password in the form.
    - Click "Add Password" to save it to the database.
@@ -60,7 +60,7 @@ PassOP consists of two main components:
 
 ## Usage
 
-- Open your browser and navigate to https://password-manager-delta-seven.vercel.app.
+- Open your browser and navigate to https://passwordmanage.vercel.app.
 - Start adding your passwords using the form.
 - Use the table to manage your saved passwords.
 - Ensure the backend server is running for full functionality.
